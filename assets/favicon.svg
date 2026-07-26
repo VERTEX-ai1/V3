@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#101418"/>
+  <rect x="16" y="6" width="14.14" height="14.14" transform="rotate(45 16 13)" fill="#d63a2f"/>
+  <text x="16" y="27" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#f7f5f0" text-anchor="middle" letter-spacing="0.5">DF</text>
+</svg>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request a Rate — Get a Freight Quote | Density Freight Inc.</title>
+  <meta name="description" content="Request a freight rate from Density Freight Inc. Tell us your origin, destination, equipment and pickup date and we'll come back with a competitive quote and a vetted carrier." />
+  <meta name="theme-color" content="#101418" />
+  <link rel="canonical" href="https://www.densityfreight.ca/quote.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Density Freight Inc." />
+  <meta property="og:title" content="Request a Rate — Density Freight Inc." />
+  <meta property="og:description" content="Tell us your lane and equipment; get a competitive freight rate from a vetted carrier network." />
+  <meta property="og:url" content="https://www.densityfreight.ca/quote.html" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <header class="nav" data-nav>
+    <a href="index.html" class="brand" aria-label="Density Freight Inc. home"><span class="mark" aria-hidden="true"></span> Density<span style="color:var(--red)">.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a><a href="services.html">Services</a><a href="coverage.html">Coverage</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a href="quote.html" class="btn nav-cta" data-magnetic style="--bg:var(--red)"><span>Request a Rate</span><span class="arrow" aria-hidden="true">→</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </header>
+  <div class="menu" id="menu">
+    <nav class="menu-links" aria-label="Mobile"><a href="index.html">Home</a><a href="services.html">Services</a><a href="coverage.html">Coverage</a><a href="about.html">About</a><a href="quote.html">Request a Rate</a><a href="contact.html">Contact</a></nav>
+    <div class="menu-foot"><a href="tel:+14388556854">+1 438 855 6854</a><a href="mailto:info@densityfreight.ca">info@densityfreight.ca</a><span>33 Lakeland Cres, Scarborough, ON</span></div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero wrap">
+      <span class="page-hero__index">Request a Rate</span>
+      <div class="eyebrow-row"><span class="kicker">Let&rsquo;s move it</span></div>
+      <h1>
+        <span class="line-mask"><span class="line">Get a rate</span></span>
+        <span class="line-mask"><span class="line">on your <span class="red">lane.</span></span></span>
+      </h1>
+      <p class="lede">Fill in the details below. Submitting opens your email app with everything prefilled to info@densityfreight.ca. Or just call us directly.</p>
+    </section>
+
+    <section class="section wrap" style="padding-top:clamp(2rem,4vw,3.5rem)">
+      <div class="form-wrap">
+        <aside class="form-aside">
+          <h2>Two ways to reach a person.</h2>
+          <p class="lede">Prefer to talk it through? Call us and we&rsquo;ll quote you on the spot.</p>
+          <div class="form-aside__contact">
+            <a href="tel:+14388556854"><span class="lbl">Fahmi Farooqui</span><span class="val">+1 438 855 6854</span></a>
+            <a href="mailto:info@densityfreight.ca"><span class="lbl">Rate requests</span><span class="val">info@densityfreight.ca</span></a>
+          </div>
+        </aside>
+
+        <form class="form" data-mailto="info@densityfreight.ca" novalidate>
+          <div class="field">
+            <label for="company">Company <span class="req" aria-hidden="true">*</span></label>
+            <input id="company" name="company" type="text" required autocomplete="organization" placeholder="Your company" />
+          </div>
+          <div class="field">
+            <label for="name">Contact name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(000) 000-0000" />
+          </div>
+          <div class="field">
+            <label for="origin">Origin <span class="req" aria-hidden="true">*</span></label>
+            <input id="origin" name="origin" type="text" required placeholder="City, Province / State" />
+          </div>
+          <div class="field">
+            <label for="destination">Destination <span class="req" aria-hidden="true">*</span></label>
+            <input id="destination" name="destination" type="text" required placeholder="City, Province / State" />
+          </div>
+          <div class="field">
+            <label for="equipment">Equipment <span class="req" aria-hidden="true">*</span></label>
+            <select id="equipment" name="equipment" required>
+              <option value="" disabled selected>Select mode</option>
+              <option>Full Truckload (FTL)</option>
+              <option>Less-than-Truckload (LTL)</option>
+              <option>Refrigerated (Reefer)</option>
+              <option>Expedited / Time-Critical</option>
+              <option>Dry Van</option>
+              <option>Flatbed / Step-Deck</option>
+              <option>Cross-Border (CA / USA)</option>
+              <option>Drayage / Rail</option>
+              <option>Not sure, advise me</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="weight">Weight / dimensions</label>
+            <input id="weight" name="weight" type="text" placeholder="e.g. 18,000 lbs · 12 pallets" />
+          </div>
+          <div class="field">
+            <label for="date">Pickup date</label>
+            <input id="date" name="date" type="date" />
+          </div>
+          <div class="field field--full">
+            <label for="details">Anything else</label>
+            <textarea id="details" name="details" placeholder="Commodity, special handling, temperature, deadlines…"></textarea>
+          </div>
+          <div class="form__submit">
+            <button type="submit" class="btn btn--red" data-magnetic><span>Send Rate Request</span><span class="arrow" aria-hidden="true">→</span></button>
+            <p class="form__note">Fields marked <span style="color:var(--red)">*</span> are required. Submitting opens your email client with the request prefilled.</p>
+          </div>
+          <p class="form__note field--full" role="status" data-form-status hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="faq-h">
+      <div class="sec-head"><h2 id="faq-h">Before you send it.</h2><p class="lede">Quick answers to what shippers usually ask first.</p></div>
+      <div class="faq">
+        <details class="faq__item">
+          <summary class="faq__q">How fast will I get a rate?<span class="sign" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>For standard lanes, expect a response the same business day. Time-critical and expedited requests are prioritized, so call us and we&rsquo;ll move immediately.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Do you cover cross-border freight?<span class="sign" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Yes. We coordinate customs documentation and bonded carriers for shipments moving in both directions between Canada and the United States.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Are your carriers insured?<span class="sign" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Every carrier is vetted for active authority plus cargo and liability coverage before they touch your freight. Standard broker agreements are in place on every move.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">I don&rsquo;t know which equipment I need.<span class="sign" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>No problem. Choose &ldquo;Not sure, advise me&rdquo; on the form, or just describe the freight and we&rsquo;ll recommend the right mode and quote it.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div><div class="footer__big">Density<span style="color:var(--red)">.</span></div><p style="color:var(--on-night-soft);max-width:34ch;margin-top:1.2rem">Efficient freight solutions across North America. Vetted carriers, full coverage, transparent service.</p></div>
+        <div class="footer__col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="coverage.html">Coverage</a></li><li><a href="about.html">About</a></li><li><a href="quote.html">Request a Rate</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Reach us</h4><ul><li><a href="tel:+14388556854">+1 438 855 6854</a></li><li><a href="mailto:info@densityfreight.ca">info@densityfreight.ca</a></li><li><p>33 Lakeland Cres,<br />Scarborough, ON M1G 2L4</p></li></ul></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; <span data-year>2026</span> Density Freight Inc.</span><span>Fully insured &amp; bonded · Vetted carrier network · Canada &amp; the U.S.</span></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
